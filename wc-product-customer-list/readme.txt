@@ -1,9 +1,9 @@
 === Product Customer List for WooCommerce ===
 Contributors: ggwicz, kokomoweb, freemius
-Tags: woocommerce, customer list, who bought, admin order list, product-specific, export customers to csv, email customers, customer list, customer, list, print, front-end, tickets, shows, courses, customers, shortcode
+Tags: woocommerce, customer list, who bought, export, email customers
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 3.1.11
+Stable tag: 3.1.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -64,7 +64,7 @@ Great for sending out e-mails or getting a list of customers for courses, for sh
 To upgrade the plugin to the premium version, simply click on "upgrade" under the plugin title in the plugin list page, or [purchase it here](https://checkout.freemius.com/mode/dialog/plugin/2009/plan/2994/).
 
 = Documentation = 
-Please see documentation [here](https://www.kokomoweb.com/docs/).
+Please see documentation [here](https://productcustomerlist.com/docs/).
 
 = Contributors: =, freemius
 * Support for variable products: [Alexandre Simard](https://profiles.wordpress.org/brocheafoin/)
@@ -84,7 +84,7 @@ Please see documentation [here](https://www.kokomoweb.com/docs/).
 
 = How do I use the shortcode? =
 
-Please see documentation [here](https://www.kokomoweb.com/docs/shortcodes-free-version/).
+Please see documentation [here](https://productcustomerlist.com/docs/shortcodes-free-version/).
 
 = Why doesn't the customer list appear when I edit a product? =
 
@@ -100,14 +100,19 @@ You can reorder the columns by dragging them and dropping them in the order you 
 
 = Available hooks and filters = 
 
-Please see documentation [here](https://www.kokomoweb.com/docs/).
+Please see documentation [here](https://productcustomerlist.com/docs/).
 
 == Screenshots ==
 
 1. The customer list in the product edit page.
 2. The settings page.
 
-== Changelog =
+== Changelog ==
+
+= 3.1.12 =
+* Declared compatibility with WooCommerce 10.3 ("WC tested up to: 10.3")
+* Plugin home moved to productcustomerlist.com — author and documentation links updated
+* Tidied the plugin tag list and fixed the changelog section header
 
 = 3.1.11 =
 * Declared compatibility with WordPress 7.0 ("Tested up to: 7.0")

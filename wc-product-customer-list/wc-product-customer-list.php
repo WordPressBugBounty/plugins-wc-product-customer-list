@@ -4,17 +4,17 @@
 Plugin Name: Product Customer List for WooCommerce
 Plugin URI: https://wordpress.org/plugins/wc-product-customer-list/
 Description: Displays a list of customers that bought a product on the edit page.
-Version: 3.1.11
+Version: 3.1.12
 Author: Kokomo
-Author URI: http://www.kokomoweb.com/
+Author URI: https://productcustomerlist.com/
 Developer: Thierry Lavergne
-Developer URI: http://www.kokomoweb.com
+Developer URI: https://productcustomerlist.com
 Text Domain: wc-product-customer-list
 Domain Path: /languages
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 5.0.0
-WC tested up to: 9.6.0
+WC tested up to: 10.3
 */
 /**
  * @package WC_Product_Customer_List
@@ -91,7 +91,7 @@ if ( !function_exists( 'wpcl_activation' ) ) {
     // Define plugin path
     define( 'WPCL_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
     define( 'WPCL_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
-    define( 'WPCL_PRO_URL', 'https://www.kokomoweb.com/en/product-customer-list-for-woocommerce/' );
+    define( 'WPCL_PRO_URL', 'https://productcustomerlist.com/' );
     // Init
     function wpcl_init() {
         // Init functions
