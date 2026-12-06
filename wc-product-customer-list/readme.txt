@@ -3,7 +3,7 @@ Contributors: ggwicz, kokomoweb, freemius
 Tags: woocommerce, customer list, who bought, export, email customers
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 3.1.12
+Stable tag: 3.1.13
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,12 @@ Please see documentation [here](https://productcustomerlist.com/docs/).
 2. The settings page.
 
 == Changelog ==
+
+= 3.1.13 =
+* Security: the customer list now takes its columns from the saved settings only
+* Security: order meta values are no longer unserialized a second time
+* Column titles no longer show a stray backslash before an apostrophe
+* Formatting-only code cleanup
 
 = 3.1.12 =
 * Declared compatibility with WooCommerce 10.3 ("WC tested up to: 10.3")
